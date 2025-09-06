@@ -1,0 +1,39 @@
+:root{
+  --bg:#0b0f14; --fg:#e5eef8; --muted:#93a4b8;
+  --card:#111723; --accent:#4ea1ff; --danger:#ff6b6b; --ok:#3ddc97;
+  --border:#1d2633;
+}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(160deg,#0b0f14,#0c121a 60%,#0b0f14);
+     color:var(--fg);font:16px/1.5 system-ui,Segoe UI,Roboto,Arial}
+.wrap{max-width:1100px;margin:0 auto;padding:20px}
+.topbar{border-bottom:1px solid var(--border);background:#0b0f14cc;backdrop-filter:saturate(1.2) blur(6px);position:sticky;top:0;z-index:5}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between}
+.topbar a{color:var(--fg);text-decoration:none;margin-left:14px;opacity:.9}
+.topbar a:hover{opacity:1;color:var(--accent)}
+.topbar a.danger{color:var(--danger)}
+h1{margin:18px 0 12px}
+label{display:block;margin:.6rem 0 .3rem;color:var(--muted)}
+input,select,textarea,button,.btn{
+  width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--border);
+  background:var(--card);color:var(--fg);outline:none
+}
+input:focus,select:focus,textarea:focus{border-color:var(--accent)}
+button,.btn{display:inline-block;width:auto;cursor:pointer}
+.btn{background:#16202e}
+.btn:hover{background:#1b2636}
+button{background:var(--accent);color:#001325;border-color:#3b8be0}
+button:hover{filter:brightness(1.05)}
+button.danger{background:var(--danger);border-color:#e45858;color:#230000}
+.flash{padding:.8rem 1rem;border-radius:10px;margin:1rem 0}
+.flash.ok{background:#0d1f17;border:1px solid #133d2c}
+.flash.err{background:#2a1313;border:1px solid #512323}
+.table{width:100%;border-collapse:collapse;margin-top:10px;background:#0d1420;border-radius:14px;overflow:hidden}
+.table th,.table td{border-bottom:1px solid var(--border);padding:12px;vertical-align:top}
+.table th{color:#b7c7db;background:#0f1726;text-align:left}
+.pre,pre{white-space:pre-wrap;word-break:break-word}
+.inline{display:inline}
+.env-form{display:flex;gap:10px;align-items:center;margin:10px 0 16px}
+.muted{color:var(--muted)}
+.footer{opacity:.7;margin:30px 0 40px;text-align:center}
+.actions{display:flex;gap:10px;align-items:center;margin-top:10px}
