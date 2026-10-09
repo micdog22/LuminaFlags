@@ -1,4 +1,4 @@
-# LuminaFlags — Feature Flags & Remote Config em PHP puro
+# LuminaFlags: Feature Flags & Remote Config em PHP puro
 
 LuminaFlags é um servidor de *feature flags* e *remote config* feito **sem Composer** e **sem frameworks**, usando apenas PHP e SQLite. 
 Ideal para aprendizado e para projetos pequenos que precisam ligar/desligar recursos em produção por ambiente (ex.: `dev`, `staging`, `prod`) sem novas deploys.
@@ -53,4 +53,4 @@ scripts/       # Utilitários (init_db.php)
 MicDog (Michael Douglas)
 
 ## 📄 Licença
-MIT — veja `LICENSE`.
+MIT. Veja [LICENSE](LICENSE).
